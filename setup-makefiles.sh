@@ -19,12 +19,12 @@
 set -e
 
 # Required!
-export DEVICE=gt510lte
+export DEVICE=gt510wifi
 export DEVICE_COMMON=gte-common
 export VENDOR=samsung
 
 export SETUP_DEVICE_DIR=1
-export SETUP_DEVICE_COMMON_DIR=1
-export SETUP_BOARD_COMMON_DIR=1
+export SETUP_DEVICE_COMMON_DIR=0
+export SETUP_BOARD_COMMON_DIR=0
 
 ./../../$VENDOR/$DEVICE_COMMON/setup-makefiles.sh $@
