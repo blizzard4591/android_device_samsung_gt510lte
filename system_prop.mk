@@ -2,9 +2,9 @@
 PRODUCT_PROPERTY_OVERRIDES += \
 	ro.opengles.version=196608
 
-# turn onscreen nav
+# Hardware navigation keys (home + capacitive back/recents)
 PRODUCT_PROPERTY_OVERRIDES += \
-	qemu.hw.mainkeys=0
+	qemu.hw.mainkeys=1
 
 PRODUCT_PACKAGES += \
 	FlipFlap

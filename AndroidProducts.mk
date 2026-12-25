@@ -14,10 +14,10 @@
 # limitations under the License.
 #
 
-LOCAL_PATH := device/samsung/gt510wifi
-PRODUCT_MAKEFILES := $(LOCAL_DIR)/lineage_gt510wifi.mk
+LOCAL_PATH := device/samsung/gt510lte
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/lineage_gt510lte.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_gt510wifi-user \
-    lineage_gt510wifi-userdebug \
-    lineage_gt510wifi-eng
+    lineage_gt510lte-user \
+    lineage_gt510lte-userdebug \
+    lineage_gt510lte-eng

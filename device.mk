@@ -1,10 +1,12 @@
-#Inherit from vendor
+# Inherit from vendor
+# Stage 1: the T550 and T555 share all hardware except the modem, so reuse the
+# gt510wifi blobs until the LTE (RIL) blobs are wired up.
 $(call inherit-product-if-exists, vendor/samsung/gt510wifi/gt510wifi-vendor.mk)
 
 # Inherit from common
 $(call inherit-product, device/samsung/gte-common/device-common.mk)
 
-LOCAL_PATH := device/samsung/gt510wifi
+LOCAL_PATH := device/samsung/gt510lte
 
 # System properties
 -include $(LOCAL_PATH)/system_prop.mk
@@ -47,4 +49,4 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/camera/A05QF_sr544_module_info.xml:system/etc/C05QF_sr544_module_info.xml
 
 # Common overlay
-DEVICE_PACKAGE_OVERLAYS += device/samsung/gt510wifi/overlay
+DEVICE_PACKAGE_OVERLAYS += device/samsung/gt510lte/overlay

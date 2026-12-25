@@ -1,6 +1,6 @@
-# android_device_samsung_gt5note10wifi
+# android_device_samsung_gt510lte
 
-## Device tree for Samsung Galaxy Tab (A) SM-P550 [gt5note10wifi]
+## Device tree for Samsung Galaxy Tab A 9.7 (2015) LTE SM-T555 [gt510lte]
 
 Basic   | Spec Sheet
 -------:|:-------------------------
