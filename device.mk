@@ -1,3 +1,7 @@
+# Camera blobs from the T555 stock firmware. Must come before the gt510wifi
+# vendor tree: the first PRODUCT_COPY_FILES entry for a destination wins.
+$(call inherit-product-if-exists, vendor/samsung/gt510lte/gt510lte-camera.mk)
+
 # Inherit from vendor
 # Stage 1: the T550 and T555 share all hardware except the modem, so reuse the
 # gt510wifi blobs until the LTE (RIL) blobs are wired up.
